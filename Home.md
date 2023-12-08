@@ -19,13 +19,14 @@
 - **Dual H-bridge motor driver**: Controls the car's movement.
 
 ## Block Diagram
-[Insert block diagram image here]
+![Block Diagram](block_diagram.png)
 
 ## Device Setup
-[Insert images of the car setup here]
+![Car Setup](car_setup_1.JPG)
+![Car Setup](car_setup_2.JPG)
 
 ## Demo
-[Insert YouTube video link here]
+[![Demo Video](https://img.youtube.com/vi/feu3WhXpSv0/maxresdefault.jpg)](https://youtube.com/shorts/feu3WhXpSv0)
 
 ## Summary
 - The Smart Obstacle Avoidance and Manual Control Car has been successfully developed and tested, performing largely as expected. A notable limitation is the ultrasonic sensor's narrow field of view, which can lead to the car's edges occasionally colliding with obstacles. This is primarily due to the sensor's inability to detect objects that are not directly in front of it.
