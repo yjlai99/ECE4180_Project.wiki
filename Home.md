@@ -19,11 +19,11 @@
 - **Dual H-bridge motor driver**: Controls the car's movement.
 
 ## Block Diagram
-![Block Diagram](block_diagram.png)
+![Block Diagram](https://github.com/yjlai99/ECE4180_Project/raw/main/block_diagram.png)
 
 ## Device Setup
-![Car Setup](car_setup_1.JPG)
-![Car Setup](car_setup_2.JPG)
+![Car Setup](https://github.com/yjlai99/ECE4180_Project/raw/main/car_setup_1.JPG)
+![Car Setup](https://github.com/yjlai99/ECE4180_Project/raw/main/car_setup_2.JPG)
 
 ## Demo
 [![Demo Video](https://img.youtube.com/vi/feu3WhXpSv0/maxresdefault.jpg)](https://youtube.com/shorts/feu3WhXpSv0)
